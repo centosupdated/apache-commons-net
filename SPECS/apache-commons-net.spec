@@ -4,7 +4,7 @@
 
 Name:           apache-%{short_name}
 Version:        3.2
-Release:        7%{?dist}
+Release:        8%{?dist}
 Summary:        Internet protocol suite Java library
 License:        ASL 2.0
 Group:          Development/Libraries
@@ -64,6 +64,9 @@ rm src/test/java/org/apache/commons/net/time/TimeTCPClientTest.java
 %doc LICENSE.txt NOTICE.txt
 
 %changelog
+* Fri Dec 27 2013 Daniel Mach <dmach@redhat.com> - 3.2-8
+- Mass rebuild 2013-12-27
+
 * Fri Sep 20 2013 Mikolaj Izdebski <mizdebsk@redhat.com> - 3.2-7
 - Add BuildRequires on apache-commons-parent >= 26-7
 
